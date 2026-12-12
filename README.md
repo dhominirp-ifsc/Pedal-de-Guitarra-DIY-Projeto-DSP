@@ -50,7 +50,7 @@ Nos testes experimentais, verificou-se que esses dois capacitores nas entradas a
 2. Abra `firmware/pedaleira_esp32s3/pedaleira_esp32s3.ino`.
 3. Selecione a placa **ESP32S3 Dev Module** e faça o upload via USB.
 4. Alimente a placa com uma fonte externa **9 V DC** padrão de pedal.
-5. Conecte seu celular ou PC à rede Wi-Fi **`Pedal-ESP32`** (senha "12345678" e acesse **`http://192.168.4.1`** no navegador.
+5. Conecte seu celular ou PC à rede Wi-Fi **`Pedal-ESP32`** (senha "12345678") e acesse **`http://192.168.4.1`** no navegador.
 
 > [!NOTE]
 > A porta USB alimenta apenas o microcontrolador **ESP32-S3** (para gravação de firmware e monitor serial). A placa não opera sob alimentação USB — o uso da fonte externa de **9 V DC** é obrigatório para o funcionamento do pedal.
