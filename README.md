@@ -26,7 +26,7 @@ Projeto acadêmico de uma pedaleira multi-efeitos digital baseada no microcontro
 
 Nos testes experimentais, verificou-se que esses dois capacitores nas entradas analógicas do módulo comercial formam um filtro passa-baixas muito agressivo, cortando os agudos e abafando o timbre da guitarra. Como o pré-amplificador deste projeto já possui um filtro anti-aliasing dimensionado em **15,9 kHz** (`R15 = 1 kΩ`, `C15 = 10 nF`) — além da filtragem anti-aliasing interna do próprio CI `PCM1808` —, a remoção deles restabelece a largura de banda projetada.
 
-![Capacitores removidos no módulo PCM1808](imagens/capacitores%20removidos%20pcm1808.png)
+![Capacitores removidos no módulo PCM1808](imagens/fotos_pcb/capacitores_removidos_pcm1808.png)
 
 ---
 
@@ -60,12 +60,12 @@ Nos testes experimentais, verificou-se que esses dois capacitores nas entradas a
 ## Galeria do Protótipo
 
 ### Placa Eletrônica (PCI CNC)
-![Placa Montada](imagens/placa_superior.jpg)
-![Placa sem Módulos](imagens/placa_superior_sem_modulos.jpg)
-![Face Inferior CNC](imagens/placa_inferior_cnc.jpg)
+![Placa Montada](imagens/fotos_pcb/captura_superior_com_modulos.jpg)
+![Placa sem Módulos](imagens/fotos_pcb/captura_superior_sem_modulos.jpg)
+![Face Inferior CNC](imagens/fotos_pcb/captura_inferior.jpg)
 
 ### Interface Web Local
-![Interface Web - Presets](imagens/interface_web1.png)
-![Interface Web - Anti-Ruído e Drive](imagens/interface_web2.png)
-![Interface Web - Modulação e Delay](imagens/interface_web3.png)
-![Interface Web - Reverb, Tremolo e Master](imagens/interface_web4.png)
+![Interface Web - Presets](imagens/pagina_web/configuracao_presets.png)
+![Interface Web - Anti-Ruído e Drive](imagens/pagina_web/anti-ruido_e_distorcoes.png)
+![Interface Web - Modulação e Delay](imagens/pagina_web/modulacao_e_delay.png)
+![Interface Web - Reverb, Tremolo e Master](imagens/pagina_web/reverb_tremolo_e_volume.png)
