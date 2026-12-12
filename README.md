@@ -60,9 +60,9 @@ Nos testes experimentais, verificou-se que esses dois capacitores nas entradas a
 ## Galeria do Protótipo
 
 ### Placa Eletrônica (PCI CNC)
-![Placa Montada](imagens/fotos_pcb/captura_superior_com_modulos.jpg)
-![Placa sem Módulos](imagens/fotos_pcb/captura_superior_sem_modulos.jpg)
-![Face Inferior CNC](imagens/fotos_pcb/captura_inferior.jpg)
+![Placa Montada](imagens/fotos_pcb/captura_superior_com_modulos.jpeg)
+![Placa sem Módulos](imagens/fotos_pcb/captura_superior_sem_modulos.jpeg)
+![Face Inferior CNC](imagens/fotos_pcb/captura_inferior.jpeg)
 
 ### Interface Web Local
 ![Interface Web - Presets](imagens/pagina_web/configuracao_presets.png)
